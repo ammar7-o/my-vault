@@ -1,11 +1,15 @@
 {
   "baseFontSizeAction": true,
-  "baseFontSize": 19,
+  "baseFontSize": 21,
   "nativeMenus": false,
   "enabledCssSnippets": [
     "google-dark",
     "all.min",
     "snnipets"
   ],
-  "accentColor": ""
+  "accentColor": "",
+  "interfaceFontFamily": "Noto Sans Arabic,Cantarell,Arial",
+  "textFontFamily": "Noto Sans Arabic",
+  "showRibbon": true,
+  "cssTheme": ""
 }

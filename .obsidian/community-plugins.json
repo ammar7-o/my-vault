@@ -16,5 +16,7 @@
   "obsidian-pandoc",
   "multi-properties",
   "obsidian-text-format",
-  "hide-folders"
+  "hide-folders",
+  "editing-toolbar",
+  "copilot"
 ]

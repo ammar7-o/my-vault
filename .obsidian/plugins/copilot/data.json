@@ -1,0 +1,1196 @@
+{
+  "userId": "984d18c2-b850-4ebc-9207-54b805644d4b",
+  "isPaidUser": false,
+  "isPlusUser": false,
+  "entitlementToken": "",
+  "entitlementExpiresAt": 0,
+  "plusLicenseKey": "",
+  "openAIApiKey": "",
+  "openAIOrgId": "",
+  "huggingfaceApiKey": "",
+  "cohereApiKey": "",
+  "anthropicApiKey": "",
+  "googleApiKey": "",
+  "openRouterAiApiKey": "",
+  "xaiApiKey": "",
+  "mistralApiKey": "",
+  "deepseekApiKey": "",
+  "siliconflowApiKey": "",
+  "defaultChainType": "llm_chain",
+  "defaultModelKey": "",
+  "contextTurns": 15,
+  "userSystemPrompt": "",
+  "openAIProxyBaseUrl": "",
+  "stream": true,
+  "copilotFolder": "copilot",
+  "copilotRootHistory": [
+    "copilot"
+  ],
+  "upgradedToV8FromLegacy": false,
+  "defaultSaveFolder": "copilot/copilot-conversations",
+  "defaultConversationTag": "copilot-conversation",
+  "autosaveChat": true,
+  "autoAttachActiveNote": true,
+  "defaultOpenArea": "view",
+  "defaultSendShortcut": "enter",
+  "customPromptsFolder": "copilot/copilot-custom-prompts",
+  "qaExclusions": "copilot",
+  "qaInclusions": "",
+  "chatNoteContextPath": "",
+  "chatNoteContextTags": [],
+  "debug": false,
+  "maxSourceChunks": 30,
+  "enableInlineCitations": true,
+  "groqApiKey": "",
+  "activeModels": [],
+  "lexicalSearchRamLimit": 100,
+  "promptUsageTimestamps": {},
+  "promptSortStrategy": "timestamp",
+  "chatHistorySortStrategy": "recent",
+  "projectsFolder": "copilot/projects",
+  "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
+  "inlineEditCommands": [],
+  "projectList": [],
+  "lastDismissedVersion": null,
+  "lastShownStartupVersion": null,
+  "passMarkdownImages": true,
+  "enableAutonomousAgent": true,
+  "enableCustomPromptTemplating": true,
+  "enableSelfHostMode": false,
+  "enableMiyo": false,
+  "enableMiyoSearchSkill": true,
+  "miyoSearchAll": false,
+  "miyoExtraSearchFolders": [],
+  "miyoSearchMaxResults": 20,
+  "miyoSearchMaxVariants": 2,
+  "relevantNotesLiveUpdate": true,
+  "miyoServerUrl": "",
+  "selfHostSearchProvider": "firecrawl",
+  "firecrawlApiKey": "",
+  "perplexityApiKey": "",
+  "parallelApiKey": "",
+  "exaApiKey": "",
+  "supadataApiKey": "",
+  "enableMiyoDocumentProcessing": true,
+  "enableLexicalBoosts": true,
+  "suggestedDefaultCommands": false,
+  "autonomousAgentEnabledToolIds": [
+    "localSearch",
+    "readNote",
+    "webSearch",
+    "pomodoro",
+    "youtubeTranscription",
+    "writeFile",
+    "editFile",
+    "updateMemory"
+  ],
+  "reasoningEffort": "low",
+  "verbosity": "medium",
+  "memoryFolderName": "copilot/memory",
+  "enableRecentConversations": true,
+  "maxRecentConversations": 30,
+  "enableSavedMemory": true,
+  "quickCommandIncludeNoteContext": true,
+  "autoAcceptEdits": false,
+  "diffViewMode": "split",
+  "userSystemPromptsFolder": "copilot/system-prompts",
+  "defaultSystemPromptTitle": "",
+  "autoCompactThreshold": 128000,
+  "convertedDocOutputFolder": "",
+  "agentMode": {
+    "byok": {},
+    "activeBackend": "opencode",
+    "backends": {
+      "opencode": {
+        "defaultModel": {
+          "baseModelId": "opencode/big-pickle",
+          "effort": null
+        }
+      }
+    },
+    "debugFullFrames": true,
+    "offerFeedbackCards": true,
+    "notificationSound": true,
+    "notificationSoundId": "piano",
+    "skills": {
+      "folder": "copilot/skills",
+      "builtinPreferences": {
+        "copilot-web-search": {
+          "disabled": true
+        },
+        "copilot-web-fetch": {
+          "disabled": true
+        },
+        "obsidian-bases": {
+          "disabledAgents": [
+            "claude"
+          ]
+        },
+        "json-canvas": {
+          "disabledAgents": [
+            "claude",
+            "codex"
+          ]
+        }
+      }
+    },
+    "deviceProfiles": {
+      "0163af99-8293-4601-88d2-0dc2c477fb32": {
+        "claudeCliPath": "/home/ammar/.local/bin/claude",
+        "opencode": {
+          "binaryPath": "/home/ammar/.opencode/bin/opencode",
+          "binaryVersion": "2.1.4",
+          "binarySource": "custom",
+          "probeSessionId": "ses_de2b3378bffe2lEraFWcZLlyjH"
+        }
+      }
+    }
+  },
+  "providers": {
+    "e52a806b-b8a0-41df-b902-d834bf860612": {
+      "providerType": "anthropic",
+      "displayName": "Claude",
+      "origin": {
+        "kind": "agent",
+        "agentType": "claude"
+      },
+      "requiresApiKey": false,
+      "providerId": "e52a806b-b8a0-41df-b902-d834bf860612",
+      "addedAt": 1795787592957,
+      "apiKeyKeychainId": null
+    },
+    "260d95b5-f6f3-441e-97e5-d69920f85083": {
+      "providerType": "openai-compatible",
+      "displayName": "OpenCode",
+      "origin": {
+        "kind": "agent",
+        "agentType": "opencode"
+      },
+      "requiresApiKey": false,
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "addedAt": 1795787901409,
+      "apiKeyKeychainId": null
+    }
+  },
+  "configuredModels": [
+    {
+      "providerId": "e52a806b-b8a0-41df-b902-d834bf860612",
+      "info": {
+        "id": "default",
+        "displayName": "Default (recommended)",
+        "description": "Use the default model (currently Opus 5.5) · $4/$20 per Mtok"
+      },
+      "configuredModelId": "a4910aad-9a70-4c1c-a48e-25fa2e679495",
+      "configuredAt": 1795787593615
+    },
+    {
+      "providerId": "e52a806b-b8a0-41df-b902-d834bf860612",
+      "info": {
+        "id": "opus",
+        "displayName": "Opus",
+        "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok"
+      },
+      "configuredModelId": "de13fe5a-70af-4ce6-b19b-26345c08a38f",
+      "configuredAt": 1795787593617
+    },
+    {
+      "providerId": "e52a806b-b8a0-41df-b902-d834bf860612",
+      "info": {
+        "id": "fable",
+        "displayName": "Fable",
+        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks · $10/$50 per Mtok"
+      },
+      "configuredModelId": "fce903e9-db3c-4823-bb77-67d5e11ba8f7",
+      "configuredAt": 1795787593617
+    },
+    {
+      "providerId": "e52a806b-b8a0-41df-b902-d834bf860612",
+      "info": {
+        "id": "sonnet",
+        "displayName": "Sonnet",
+        "description": "Sonnet 5.5 · Efficient for routine tasks · $2/$10 per Mtok"
+      },
+      "configuredModelId": "06d63999-14e0-41f3-8f35-ecd4b90764d7",
+      "configuredAt": 1795787593618
+    },
+    {
+      "providerId": "e52a806b-b8a0-41df-b902-d834bf860612",
+      "info": {
+        "id": "haiku",
+        "displayName": "Haiku",
+        "description": "Haiku 5.5 · Fastest for quick answers · $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100k)"
+      },
+      "configuredModelId": "09a14b47-e3bb-4d8e-9835-339c48479544",
+      "configuredAt": 1795787593618
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/deep-research-max-preview-04-2026",
+        "displayName": "google/Deep Research Max Preview (Apr-21-2026)"
+      },
+      "configuredModelId": "b587c8e1-51fb-43f5-81a9-789f8de780a2",
+      "configuredAt": 1795787901433
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/deep-research-preview-04-2026",
+        "displayName": "google/Deep Research Preview (Apr-21-2026)"
+      },
+      "configuredModelId": "b85c3d49-1e24-41e1-8ac2-34e10b374b87",
+      "configuredAt": 1795787901434
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-2.5-flash-lite",
+        "displayName": "google/Gemini 2.5 Flash-Lite",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2025-07-22"
+      },
+      "configuredModelId": "9056b73e-35dc-48b9-b1c8-982c90e76127",
+      "configuredAt": 1795787901436
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3-flash-preview",
+        "displayName": "google/Gemini 3 Flash Preview",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2025-12-17"
+      },
+      "configuredModelId": "a7ae04eb-b7a2-478a-b2e1-b18189c6b8dd",
+      "configuredAt": 1795787901437
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.1-pro-preview",
+        "displayName": "google/Gemini 3.1 Pro Preview",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-02-19",
+        "cost": {
+          "input": 2,
+          "output": 12,
+          "cacheRead": 0.2
+        }
+      },
+      "configuredModelId": "d3082f75-4af9-407c-ab83-76db49c7a243",
+      "configuredAt": 1795787901438
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.1-pro-preview-customtools",
+        "displayName": "google/Gemini 3.1 Pro Preview Custom Tools",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048756,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-02-19",
+        "cost": {
+          "input": 2.116,
+          "output": 12.696,
+          "cacheRead": 0.2116,
+          "cacheWrite": 0.39675
+        }
+      },
+      "configuredModelId": "14f7d12e-49a9-4d2a-af7d-0d5b10e6a6c2",
+      "configuredAt": 1795787901438
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.5-flash-lite",
+        "displayName": "google/Gemini 3.5 Flash Lite",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-07-21",
+        "cost": {
+          "input": 0.3,
+          "output": 2.5,
+          "cacheRead": 0.03,
+          "cacheWrite": 0.03
+        }
+      },
+      "configuredModelId": "cc2e6144-bf3f-4c4c-98de-c3aae6eb3f8d",
+      "configuredAt": 1795787901438
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.6-flash",
+        "displayName": "google/Gemini 3.6 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-07-21",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15
+        }
+      },
+      "configuredModelId": "070b99e6-05b3-468d-9078-49f758b252ba",
+      "configuredAt": 1795787901439
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.8-flash",
+        "displayName": "google/Gemini 3.8 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-02",
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredModelId": "6d5bb61d-f6e8-4270-be09-ddd998ce5f9d",
+      "configuredAt": 1795787901439
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-4-argon",
+        "displayName": "google/Gemini 4 Argon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-10-13",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1
+        }
+      },
+      "configuredModelId": "7d91d164-4665-4216-a6a9-64fd0fd98c5e",
+      "configuredAt": 1795787901441
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-4-carbon",
+        "displayName": "google/Gemini 4 Carbon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-10",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1
+        }
+      },
+      "configuredModelId": "9fdd21c2-aa62-40ad-9119-8b78958d4aeb",
+      "configuredAt": 1795787901442
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-4-hydrogen",
+        "displayName": "google/Gemini 4 Hydrogen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-12",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredModelId": "7bcdf0c9-1bb1-473b-a67b-401e6c7c0085",
+      "configuredAt": 1795787901442
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-4-neon",
+        "displayName": "google/Gemini 4 Neon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-18",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cacheRead": 0.15
+        }
+      },
+      "configuredModelId": "6a2ce928-3d6f-4d16-bf7b-da22f0ac65b0",
+      "configuredAt": 1795787901443
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-flash-latest",
+        "displayName": "google/Gemini Flash Latest",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-08-13",
+        "cost": {
+          "input": 1.587,
+          "output": 9.522,
+          "cacheRead": 0.1587,
+          "cacheWrite": 0.088167
+        }
+      },
+      "configuredModelId": "799a5b1e-1217-4fd1-a8d1-a2e3673cc2b7",
+      "configuredAt": 1795787901443
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-flash-lite-latest",
+        "displayName": "google/Gemini Flash-Lite Latest",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-07-21",
+        "cost": {
+          "input": 0.25,
+          "output": 1.5,
+          "cacheRead": 0.025
+        }
+      },
+      "configuredModelId": "47df49f2-4320-4cdd-8022-1648bf7f4728",
+      "configuredAt": 1795787901444
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-pro-latest",
+        "displayName": "google/Gemini Pro Latest",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536,
+          "input": 1048576
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-03-29",
+        "cost": {
+          "input": 2,
+          "output": 12,
+          "cacheRead": 0.2,
+          "cacheWrite": 0.375
+        }
+      },
+      "configuredModelId": "88b5f3ee-0bd8-4c68-8b6b-48771dc00228",
+      "configuredAt": 1795787901444
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "displayName": "google/Gemma 4 26B A4B IT",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-04-02",
+        "cost": {
+          "input": 0.1587,
+          "output": 0.6348,
+          "cacheRead": 0.1058
+        }
+      },
+      "configuredModelId": "e1c40afa-b62b-46a1-a669-b62a9b14e456",
+      "configuredAt": 1795787901445
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemma-4-31b-it",
+        "displayName": "google/Gemma 4 31B IT",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144,
+          "output": 131072
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-04-02",
+        "cost": {
+          "input": 0.14,
+          "output": 0.4
+        }
+      },
+      "configuredModelId": "2322b9d1-5173-4701-9c37-1c5a12ce97a6",
+      "configuredAt": 1795787901445
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/beam-free",
+        "displayName": "opencode/Beam Free"
+      },
+      "configuredModelId": "385ff5aa-85b2-462c-a2ae-ceaa2b2ea740",
+      "configuredAt": 1795787901446
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/big-pickle",
+        "displayName": "opencode/Big Pickle"
+      },
+      "configuredModelId": "323aa96b-7a46-44f9-a2c0-1575dbcfe37d",
+      "configuredAt": 1795787901446
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/deepseek-v4.1-flash-free",
+        "displayName": "opencode/DeepSeek V4.1 Flash Free"
+      },
+      "configuredModelId": "f1ff57d1-e13e-4457-9b99-c90cc79392f9",
+      "configuredAt": 1795787901446
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/flint-40b-free",
+        "displayName": "opencode/Flint 40B Free"
+      },
+      "configuredModelId": "79f2e46e-3faa-49b8-9f8a-5efca07897b0",
+      "configuredAt": 1795787901448
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
+      },
+      "configuredModelId": "334b0d59-520e-4159-859e-f160f7f86e8f",
+      "configuredAt": 1795787901449
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/iceman-free",
+        "displayName": "opencode/Iceman Free"
+      },
+      "configuredModelId": "df3baaeb-06fb-420f-919c-067b229a9273",
+      "configuredAt": 1795787901449
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/mimo-v2.6-flash-free",
+        "displayName": "opencode/MiMo-V2.6-Flash Free"
+      },
+      "configuredModelId": "199d86b4-66c0-4703-9a9c-0270ae461d96",
+      "configuredAt": 1795787901450
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/nemotron-3.5-lightning-free",
+        "displayName": "opencode/Nemotron 3.5 Lightning Free"
+      },
+      "configuredModelId": "5cb58291-3bdb-4e6b-a583-393f33dc1d62",
+      "configuredAt": 1795787901450
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/nemotron-3.5-super-vl-free",
+        "displayName": "opencode/Nemotron 3.5 Super VL Free"
+      },
+      "configuredModelId": "0846a8b6-2cf0-497e-9741-ad4c73ea9d4a",
+      "configuredAt": 1795787901450
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "fe50b842-dd1a-4df5-b2a8-39657f3cf35f",
+      "configuredAt": 1795787901451
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
+      },
+      "configuredModelId": "d3697ff3-f76b-45b7-b119-f689b62bb6a6",
+      "configuredAt": 1795787901451
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.1-flash-live-preview",
+        "displayName": "google/Gemini 3.1 Flash Live Preview"
+      },
+      "configuredModelId": "206d2809-5eb2-409c-8bf3-57a0a1f76ecc",
+      "configuredAt": 1795788296419
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-embedding-2",
+        "displayName": "google/Gemini Embedding 2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 8192,
+          "output": 8192
+        },
+        "reasoning": false,
+        "toolCall": false,
+        "isEmbedding": true,
+        "releaseDate": "2026-04-22",
+        "cost": {
+          "input": 0.2,
+          "output": 0
+        }
+      },
+      "configuredModelId": "3f7c6424-68fb-45e0-85fd-b9fe319bc9ac",
+      "configuredAt": 1795788296420
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/lyria-3-clip-preview",
+        "displayName": "google/Lyria 3 Clip Preview",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": false,
+        "toolCall": false,
+        "releaseDate": "2026-03-25",
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "configuredModelId": "5f394bee-3155-473d-abe2-1973ffd88270",
+      "configuredAt": 1795788296422
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/lyria-3-pro-preview",
+        "displayName": "google/Lyria 3 Pro Preview",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": false,
+        "toolCall": false,
+        "releaseDate": "2026-03-25",
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "configuredModelId": "2c8c806f-4dba-4d0f-94ac-8affcd502316",
+      "configuredAt": 1795788296423
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3.1-flash-lite-image",
+        "displayName": "google/Nano Banana 2 Lite",
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "pdf"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        },
+        "limits": {
+          "context": 65536,
+          "output": 58982
+        },
+        "reasoning": true,
+        "toolCall": false,
+        "releaseDate": "2026-06-30",
+        "cost": {
+          "input": 0.25,
+          "output": 1.5,
+          "cacheRead": 0.03
+        }
+      },
+      "configuredModelId": "c440983c-045c-421f-ac1d-de39fa86661c",
+      "configuredAt": 1795788296423
+    },
+    {
+      "providerId": "260d95b5-f6f3-441e-97e5-d69920f85083",
+      "info": {
+        "id": "google/gemini-3-pro-image",
+        "displayName": "google/Nano Banana Pro",
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "pdf"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        },
+        "limits": {
+          "context": 65536,
+          "output": 32768
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-05-28",
+        "cost": {
+          "input": 2,
+          "output": 12,
+          "cacheRead": 0.2,
+          "cacheWrite": 0.375
+        }
+      },
+      "configuredModelId": "1da15701-c3d9-4eb4-a2e1-83074cff94eb",
+      "configuredAt": 1795788296423
+    }
+  ],
+  "backends": {
+    "claude": {
+      "enabledModels": [
+        "a4910aad-9a70-4c1c-a48e-25fa2e679495",
+        "de13fe5a-70af-4ce6-b19b-26345c08a38f",
+        "fce903e9-db3c-4823-bb77-67d5e11ba8f7",
+        "06d63999-14e0-41f3-8f35-ecd4b90764d7",
+        "09a14b47-e3bb-4d8e-9835-339c48479544"
+      ]
+    },
+    "opencode": {
+      "enabledModels": [
+        "b587c8e1-51fb-43f5-81a9-789f8de780a2",
+        "7d91d164-4665-4216-a6a9-64fd0fd98c5e",
+        "f1ff57d1-e13e-4457-9b99-c90cc79392f9",
+        "323aa96b-7a46-44f9-a2c0-1575dbcfe37d"
+      ]
+    }
+  },
+  "copilotPlusCatalog": {
+    "models": [
+      {
+        "id": "copilot-plus-flash",
+        "displayName": "Copilot Plus Flash",
+        "description": "The default model: fastest responses and the most quota.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.2",
+        "displayName": "GLM-5.2",
+        "description": "A frontier open-weight model.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.3-flash",
+        "displayName": "GLM-5.3-Flash",
+        "description": "Fast, cost-efficient coding and long-horizon agent tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "description": "A top-tier model for the hardest reasoning and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4.1-flash",
+        "displayName": "DeepSeek V4.1 Flash",
+        "description": "Fast multimodal reasoning for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "mimo-v2.6-flash",
+        "displayName": "MiMo V2.6 Flash",
+        "description": "Cost-effective model for everyday use.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "minimax-m3",
+        "displayName": "MiniMax M3",
+        "description": "Long-context model for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 524288
+        }
+      }
+    ],
+    "defaultEnabledIds": [
+      "copilot-plus-flash",
+      "glm-5.2",
+      "glm-5.3-flash",
+      "deepseek-v4-pro",
+      "deepseek-v4.1-flash",
+      "minimax-m3"
+    ]
+  },
+  "connectors": [],
+  "customConnectors": [],
+  "miyoConnectionMode": "local",
+  "_keychainVaultId": "bae2f8d0",
+  "settingsVersion": 16
+}

@@ -56,6 +56,7 @@ book: https://drive.google.com/file/d/11dIvR8TV6QIOHYTzlZX3XYf_hnAoW1yw/view?usp
       </tr>
     </table>
 ```
+- you can use `colspan` and `rowspan` attributes in `td` elements to make it take two columns or rows or more 
 # Span And Break And Horizontal Rule
 - **`<span>`**: Groups a specific word or text for styling (stays on the same line).
 - **`<br />`**: Forces a new line.

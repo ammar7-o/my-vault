@@ -31,9 +31,11 @@
     "openBookMark": false,
     "saveBookMark": false,
     "sendToReadWise": false,
+    "bookmarkFolder": "surfing-bookmarks",
+    "defaultCategory": "ROOT",
+    "bookmarksMigrated": false,
     "pagination": "12",
     "category": "- Computer\n    - 算法\n    - 数据结构\n- obsidian\n    - surfing\n    - dataview\n",
-    "defaultCategory": "ROOT",
     "defaultColumnList": [
       "name",
       "description",
@@ -50,5 +52,30 @@
   "enableHtmlPreview": true,
   "supportLivePreviewInlineUrl": false,
   "enableTreeView": false,
-  "focusSearchBarViaKeyboard": true
+  "focusSearchBarViaKeyboard": true,
+  "mcp": {
+    "enabled": false,
+    "port": 27125,
+    "token": "",
+    "siteAccess": "ask",
+    "approvedSites": [],
+    "blockedSites": [],
+    "allowScripts": false
+  },
+  "sessionIsolation": false,
+  "adBlock": {
+    "enabled": false,
+    "filterLists": []
+  },
+  "elementHiding": {
+    "enabled": true
+  },
+  "chromeExtensions": {
+    "extensions": [],
+    "autoUpdate": false,
+    "compatibilityEnabled": true,
+    "pinned": null,
+    "autoReloadPages": false,
+    "debug": false
+  }
 }

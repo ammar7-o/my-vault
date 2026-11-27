@@ -43,7 +43,7 @@ tags:
 |Contrôle de l’évolution d’un système chimique|التحكم في تطور نظام كيميائي|
 ---
 
-### الدورة الأولى
+## الدورة الأولى
 1. Ondes mécaniques progressives 
 2. Ondes mécaniques progressives périodiques 
 3. Propagation des ondes lumineuses 
@@ -61,7 +61,7 @@ tags:
 15. État d’équilibre d’un système chimique  
 16. Transformations liées à des réactions acide-base 
 17. Dosage acido-basique 
-### الدورة الثانية
+## الدورة الثانية
 18. Lois de Newton 
 19. Chute libre verticale d’un solide 
 20. Mouvements plans 
