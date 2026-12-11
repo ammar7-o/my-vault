@@ -28,18 +28,18 @@ tags:
 |Atome et mécanique de Newton|الذرة وميكانيك نيوتن|
 ---
 ## الكيمياء
-|Français|العربية|
-|---|---|
-|Transformations lentes et transformations rapides|التحولات البطيئة والتحولات السريعة|
-|Suivi temporel d’une transformation chimique – Vitesse de réaction|التتبع الزمني لتحول كيميائي – سرعة التفاعل|
-|Transformations chimiques s’effectuant dans les 2 sens|التحولات الكيميائية المنجزة في الاتجاهين|
-|État d’équilibre d’un système chimique|حالة توازن نظام كيميائي|
-|Transformations liées à des réactions acide-base|التحولات المرتبطة بتفاعلات الحمض والقاعدة|
-|Dosage acido-basique|المعايرة الحمضية القاعدية|
-|Évolution spontanée d’un système chimique|التطور التلقائي لنظام كيميائي|
-|Transformations spontanées dans les piles et production d’énergie|التحولات التلقائية في الأعمدة الكهربائية وإنتاج الطاقة|
-|Transformations forcées (Électrolyse)|التحولات القسرية (التحليل الكهربائي)|
-|Réactions d’estérification et d’hydrolyse|تفاعلات الأسترة والتحلل المائي|
+| Français                                                           | العربية                                                |
+| ------------------------------------------------------------------ | ------------------------------------------------------ |
+| Transformations lentes et transformations rapides                  | التحولات البطيئة والتحولات السريعة                     |
+| Suivi temporel d’une transformation chimique – Vitesse de réaction | التتبع الزمني لتحول كيميائي – سرعة التفاعل             |
+| Transformations chimiques s’effectuant dans les 2 sens             | التحولات الكيميائية المنجزة في الاتجاهين               |
+| État d’équilibre d’un système chimique                             | حالة توازن نظام كيميائي                                |
+| Transformations liées à des réactions acide-base                   | التحولات المرتبطة بتفاعلات الحمض والقاعدة              |
+| Dosage acido-basique                                               | المعايرة الحمضية القاعدية                              |
+| Évolution spontanée d’un système chimique                          | التطور التلقائي لنظام كيميائي                          |
+| Transformations spontanées dans les piles et production d’énergie  | التحولات التلقائية في الأعمدة الكهربائية وإنتاج الطاقة |
+| Transformations forcées (Électrolyse)                              | التحولات القسرية (التحليل الكهربائي)                   |
+| Réactions d’estérification et d’hydrolyse                          | تفاعلات الأسترة والتحلل المائي                         |
 |Contrôle de l’évolution d’un système chimique|التحكم في تطور نظام كيميائي|
 ---
 

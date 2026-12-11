@@ -4,6 +4,9 @@ views:
     filters:
       and:
         - "!banner.isEmpty()"
+    groupBy:
+      property: file.folder
+      direction: ASC
     order:
       - file.name
       - file.tags
@@ -22,3 +25,10 @@ views:
     summaries:
       dg-publish: Empty
       file.name: Empty
+  - type: kanban
+    name: kanban
+    groupBy:
+      property: file.tags
+      direction: ASC
+    image: note.banner
+    imageAspectRatio: 0.75

@@ -1,0 +1,13 @@
+views:
+  - type: kanban
+    name: kanban
+    groupBy:
+      property: file.tags
+      direction: ASC
+    groupOrder:
+      - - "#todo"
+    columnWidth: 320
+    imageFit: contain
+    image: note.banner
+  - type: table
+    name: View

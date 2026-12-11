@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "FabJs",
+      "LiHome",
       "📁",
       "FabCss3",
-      "FabHtml5",
-      "FasListOl",
-      "LiFrame"
+      "FabHtml5"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -68,5 +68,10 @@
   },
   "volt wiki/html": "FabHtml5",
   "volt wiki/css": "FabCss3",
-  "Projects": "📁"
+  "Projects": "📁",
+  "Home": {
+    "iconName": "LiHome",
+    "iconColor": "#ffd500"
+  },
+  "volt wiki/javascript-bootcamp": "FabJs"
 }

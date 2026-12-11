@@ -1,5 +1,4 @@
 [
-  "pexels-banner",
   "terminal",
   "simple-plugin",
   "sdra-wiki-plugin",
@@ -17,6 +16,8 @@
   "multi-properties",
   "obsidian-text-format",
   "hide-folders",
+  "copilot",
   "editing-toolbar",
-  "copilot"
+  "pexels-banner",
+  "dataview"
 ]

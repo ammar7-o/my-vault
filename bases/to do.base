@@ -1,0 +1,17 @@
+filters:
+  and:
+    - file.tags.contains("todo")
+views:
+  - type: cards
+    name: card
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - file.basename
+      - file.ctime
+    image: note.banner
+    imageAspectRatio: 0.5
+  - type: table
+    name: View

@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"25243461aacc7b8e","x":-220,"y":-120,"width":250,"height":60,"color":"6","type":"text","text":"hello "},
+		{"id":"8781a38dbd857308","x":32,"y":31,"width":308,"height":109,"type":"text","text":"### ammar\n==🟠hello==\n"}
+	],
+	"edges":[
+		{"id":"f62c6a54265cdce6","fromNode":"25243461aacc7b8e","fromSide":"bottom","toNode":"8781a38dbd857308","toSide":"top"}
+	]
+}

@@ -1,4 +1,0 @@
----
-banner:
----
-- [ ] memorize  Islamic date 
